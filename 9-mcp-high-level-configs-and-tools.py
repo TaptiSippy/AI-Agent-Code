@@ -34,4 +34,6 @@ def get_order_status(order_id: str) -> str:
 if __name__ == "__main__":
     # Default transport="stdio"
     # mcp.run()
-    mcp.run(transport="sse", host="0.0.0.0", port=8000)
+    # mcp.run(transport="sse", host="0.0.0.0", port=8000)
+    # *Remote / Network server (latest recommended)  Streamable HTTP 
+    mcp.run(transport="streamable-http", port=8000)
